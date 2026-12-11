@@ -54,7 +54,9 @@ Import-Csv .\vms.example.csv | ForEach-Object {
 
 ## What I learned
 
-<!-- Write 2-3 honest sentences here: a problem you hit while building this and how you solved it. Delete this comment when done. -->
+Building this taught me how to create a golden image properly and the thinking behind it: sysprep, generalizing, and keeping one clean template so every server starts identical. From there I learned the full provisioning process and kept adding features, like automatic domain join into the right OU with a least-privilege service account.
+
+The remove script taught me the most. A script that deletes VMs is just as powerful as one that builds them, and one bad input or missing check could wipe out the wrong VM, or all of them. That's why Remove-ClusterVM.ps1 requires an exact VM name, validates it, asks for confirmation, and supports -WhatIf so you can see exactly what will be deleted before anything happens.
 
 ---
 Example values (192.0.2.0/24, example.local) are placeholders; the lab used its own addressing.
