@@ -3,6 +3,9 @@
 PowerShell that turns "I need a new server" into a running, domain-joined, highly available VM in a few minutes. It builds Windows Server 2022 VMs from a sysprepped golden image on a Hyper-V failover cluster.
 
 Built for a two-site hotel and casino infrastructure lab (BAIST Network Management capstone).
+[![Watch the demo](https://img.youtube.com/vi/dRgI8C4HRiY/hqdefault.jpg)](https://youtu.be/dRgI8C4HRiY)
+
+*1:30 demo: one command builds a domain-joined, highly available VM.*
 
 ## What it does
 
