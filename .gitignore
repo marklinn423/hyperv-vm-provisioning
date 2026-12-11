@@ -1,0 +1,5 @@
+# Real environment values stay local
+settings.psd1
+vms.csv
+*.vhdx
+unattend.xml
